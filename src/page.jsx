@@ -28,7 +28,7 @@ const PROJECTS = [
     tagline: 'Transcribes, translates, and dubs videos into multiple languages using speech recognition, translation, and TTS for synchronized dubbed audio.',
     tech: ['Python', 'Flask', 'Whisper', 'Text-to-Speech', 'FFmpeg', 'Celery'],
     color: '#f97316',
-    code: 'https://github.com/SharanAdithiyak',
+    code: 'https://github.com/ilam15/Super_Clean/tree/Cleaned',
   },
   {
     title: 'FloatChat – AI-Powered ARGO Ocean Data Discovery',
@@ -37,7 +37,7 @@ const PROJECTS = [
     tagline: 'AI conversational platform enabling users to explore and visualize global ARGO ocean datasets through natural language queries with Plotly-based dynamic visualizations.',
     tech: ['Python', 'Flask', 'OpenAI API', 'Plotly', 'NetCDF'],
     color: '#10b981',
-    code: 'https://github.com/SharanAdithiyak',
+    code: 'https://github.com/ilam15/SIH-66',
   },
   {
     title: 'Password Management System',
@@ -46,7 +46,7 @@ const PROJECTS = [
     tagline: 'Secure password manager with master authentication, real-time password generation, encrypted storage, and safe password retrieval with a user-friendly interface.',
     tech: ['Python', 'Tkinter / PyQt', 'SQLite / Firebase', 'Encryption Libraries'],
     color: '#3b82f6',
-    code: 'https://github.com/SharanAdithiyak',
+    code: 'https://github.com/SharanAdithiyak/passkey-manager',
   },
 ];
 
